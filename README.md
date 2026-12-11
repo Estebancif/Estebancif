@@ -16,7 +16,7 @@
 
 Estudiante de 2º curso de **Desarrollo de Aplicaciones Web (DAW)**. Actualmente desarrollo proyectos académicos y personales para mi portafolio.
 
-Estoy profundizando en arquitectura web, APIs REST y buenas prácticas de código, y aprendiendo frameworks como React, Angular y Laravel.
+Estoy profundizando en arquitectura web, APIs REST y buenas prácticas de código, y aprendiendo frameworks como React, Angular y Spring Boot.
 
 *Second-year **Web Application Development (DAW)** student. I'm currently building academic and personal projects for my portfolio.*
 
