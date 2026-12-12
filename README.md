@@ -38,5 +38,5 @@ Estoy profundizando en arquitectura web, APIs REST y buenas prácticas de códig
 
 <p align="center">
 <a href="mailto:estebancifuentes.b69@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" height="30"></a>
-<a href="https://www.linkedin.com/in/TU_PERFIL"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="30"></a>
+<a href="[https://www.linkedin.com/](https://www.linkedin.com/in/esteban-cifuentes-3b1240327/)in/TU_PERFIL"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="30"></a>
 </p>
